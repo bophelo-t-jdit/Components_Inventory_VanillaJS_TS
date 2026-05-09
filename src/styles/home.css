@@ -1,0 +1,39 @@
+/* Custom Elements can use id, class attributes */
+.texts {
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+
+/* Custom Elements can also become selectors in css styling, with components like nav-bar the styling must 
+    be in the innerhtml string <style></style> 
+*/
+.texts im-text {
+    position: relative;
+    top: -35px;
+    left: 70px;
+}
+
+.texts emphasize-text {
+    position: relative;
+    top: -70px;
+    left: 200px;
+}
+
+.texts bold-text {
+    position: relative;
+    top: -105px;
+    left: 340px;
+}
+
+.texts italic-text {
+    position: relative;
+    top: -140px;
+    left: 430px;
+}
+
+.texts highlighted-text {
+    position: relative;
+    top: -175px;
+    left: 510px;
+}
